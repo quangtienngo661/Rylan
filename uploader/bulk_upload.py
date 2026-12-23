@@ -1,3 +1,5 @@
+import math
+
 from helpers.Logger import logger
 from uploader.base import AIKnowledgeBase
 import tiktoken
@@ -11,7 +13,7 @@ def estimated_chunk_count(openai_instance: AIKnowledgeBase, content: str) -> int
 
     if token_count <= chunk_size:
         return 1
-    return int(1 + (token_count - chunk_size) / (chunk_size - overlap))
+    return 1 + math.ceil((token_count - chunk_size) / (chunk_size - overlap))
 
 def upload_articles(openai_instance: AIKnowledgeBase, articles: list):
     count = 0
