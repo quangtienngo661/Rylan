@@ -56,7 +56,7 @@ def test_one_failed_upload_does_not_stop_the_others(caplog):
 
 
 @pytest.mark.parametrize("tokens, chunks", [
-    (0, 1), (1, 1), (800, 1), (1200, 2), (1600, 3),
+    (0, 1), (1, 1), (800, 1), (801, 2), (1200, 2), (1201, 3), (1600, 3),
 ])
 def test_estimates_chunks_of_800_tokens_overlapping_by_400(monkeypatch, tokens, chunks):
     monkeypatch.setattr(bulk_upload._encoder.__class__, "encode", lambda self, text: [0] * tokens)
