@@ -58,8 +58,8 @@ pip install -r requirements.txt
 
 # 2. Configure environment
 cp .env.sample .env
-# Fill in API_KEY and delete the other two lines: they default to a store
-# named "Rylan" (created on the first run) and the OptiSigns Help Center
+# Fill in API_KEY. The commented lines are optional: by default the pipeline uses
+# a store named "Rylan" (created on the first run) and the OptiSigns Help Center
 
 # 3. Run
 python main.py
@@ -104,7 +104,7 @@ docker run -e API_KEY=sk-... rylan-app
 │   └── setup_vector_store.py # Finds or creates the Vector Store
 ├── helpers/
 │   └── Logger.py            # Centralized logging configuration
-├── tests/                   # Cleaner, fetcher and store lookup tests
+├── tests/                   # Run by GitHub Actions on every pull request
 └── .env.sample              # Environment variable template
 ```
 
