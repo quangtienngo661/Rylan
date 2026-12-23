@@ -1,0 +1,7 @@
+openai==2.44.0
+requests==2.34.2
+python-dotenv==1.2.2
+python-slugify==8.0.4
+markdownify==1.2.2
+beautifulsoup4==4.15.0
+tiktoken==0.13.0

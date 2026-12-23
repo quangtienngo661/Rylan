@@ -1,0 +1,151 @@
+[
+  {
+    "insertId": "6b2b862e0003682dcd8b11fd",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:30.227079987Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:30 - INFO - [VectorStore] Reusing store 'Rylan': vs_6b2b7e6e05748191be9dc7760911674f",
+    "timestamp": "2026-12-23T08:28:30.223277Z"
+  },
+  {
+    "insertId": "6b2b862f0008eb6cffabdd72",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:31.893624321Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:31 - INFO - [Scraper] 31 articles saved -> data/markdown_files/",
+    "timestamp": "2026-12-23T08:28:31.584556Z"
+  },
+  {
+    "insertId": "6b2b8630000780de9723debc",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:32.558798460Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:32 - INFO - ===============================================================",
+    "timestamp": "2026-12-23T08:28:32.491742Z"
+  },
+  {
+    "insertId": "6b2b8630000780e8356cd90d",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:32.558798460Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:32 - INFO - [Upload] added=0 updated=0 skipped=31",
+    "timestamp": "2026-12-23T08:28:32.491752Z"
+  },
+  {
+    "insertId": "6b2b8630000780fc5ee8cc12",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:32.558798460Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:32 - INFO - [Upload] Total articles uploaded: 0 | Failed: 0",
+    "timestamp": "2026-12-23T08:28:32.491772Z"
+  },
+  {
+    "insertId": "6b2b8630000780fe6252b7bd",
+    "labels": {
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-12-23T08:28:32.558798460Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "textPayload": "2026-12-23 08:28:32 - INFO - [Upload] Total chunks processed (estimated): 0",
+    "timestamp": "2026-12-23T08:28:32.491774Z"
+  },
+  {
+    "insertId": "6b2b8630000c1cdc79b9e466",
+    "labels": {
+      "container_name": "worker",
+      "instanceId": "00589257ebd4f6d46a55629885833fbec688cc1b373315687c9dde5395e3c70af5fb90b7e255c1bbd13f33967693b9eeb313e6d30568e657eb5377b49ab993bbdd1c97b7627682b39419b930066dc1f13131d7840b22f24681cf68",
+      "run.googleapis.com/execution_name": "rylan-tpwds",
+      "run.googleapis.com/task_attempt": "0",
+      "run.googleapis.com/task_index": "0"
+    },
+    "logName": "projects/rylan-518608/logs/run.googleapis.com%2Fvarlog%2Fsystem",
+    "receiveTimestamp": "2026-12-23T08:28:32.800054811Z",
+    "resource": {
+      "labels": {
+        "job_name": "rylan",
+        "location": "europe-west1",
+        "project_id": "rylan-518608"
+      },
+      "type": "cloud_run_job"
+    },
+    "severity": "INFO",
+    "textPayload": "Container called exit(0).",
+    "timestamp": "2026-12-23T08:28:32.793777Z"
+  }
+]
