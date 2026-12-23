@@ -94,6 +94,12 @@ def test_keeps_list_that_only_mentions_in_page_links():
     )
 
 
+def test_keeps_whole_list_when_only_some_items_are_in_page_links():
+    html = '<ul><li><a href="#Types">Types</a></li><li>How can I lock down my kiosk?</li></ul>'
+
+    assert to_markdown(html) == "* [Types](#Types)\n* How can I lock down my kiosk?\n"
+
+
 def test_keeps_list_of_links_to_other_articles():
     html = (
         '<h2>Related Articles</h2><ul><li><a href="/hc/en-us/articles/1">Playlists</a></li>'
